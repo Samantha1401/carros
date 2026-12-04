@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Catálogo de Carros</title>
+
+    <link rel="stylesheet" href="CSS/carros.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>🚗 Catálogo de Carros</h1>
+
+        <!-- Buscador -->
+        <input type="text" id="buscador"
+        placeholder="Buscar carro por nombre...">
+
+        <!-- Formulario -->
+        <form id="formulario">
+
+            <label>Nombre del carro:</label>
+            <input type="text" id="nombre" required>
+
+            <label>Descripción:</label>
+            <textarea id="descripcion"></textarea>
+
+            <label>Precio ($):</label>
+            <input type="number" id="precio" required>
+
+            <label>Enlace de imagen:</label>
+            <input type="url" id="imagen"
+            placeholder="https://ejemplo.com/carro.jpg">
+
+            <button type="submit">Guardar carro</button>
+
+        </form>
+
+        <h2>Carros disponibles</h2>
+
+        <div id="listaCarros"></div>
+
+    </div>
+
+    <script src="JS/carros.js"></script>
+
+</body>
+</html>
